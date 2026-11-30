@@ -78,7 +78,7 @@ def parse_servers(page: str) -> list[dict]:
             "sessions": int(sessions_match.group(1)) if sessions_match else 0,
             "l2tpIpsec": True,
         })
-        if len(result) >= 10:
+        if len(result) >= 15:
             break
 
     if not result:
