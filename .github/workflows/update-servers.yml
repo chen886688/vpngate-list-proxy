@@ -1,9 +1,9 @@
 name: Update VPN Gate server list
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: # 网页手动触发
   schedule:
-    - cron: "17 * * * *"
+    - cron: "17 * * * *" # UTC 每小时17分
 
 permissions:
   contents: write
