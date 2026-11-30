@@ -1,125 +1,125 @@
 {
   "source": "https://www.vpngate.net/cn/",
-  "updatedAtUtc": "2026-11-30T03:03:23+00:00",
+  "updatedAtUtc": "2026-11-30T03:22:20+00:00",
   "servers": [
     {
       "country": "Japan",
-      "ip": "219.100.37.193",
-      "ping": 19,
-      "speed": 429.81,
-      "sessions": 109,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.94",
+      "ip": "219.100.37.93",
       "ping": 8,
-      "speed": 375.77,
-      "sessions": 81,
+      "speed": 303.79,
+      "sessions": 102,
       "l2tpIpsec": true
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.1",
-      "ping": 19,
-      "speed": 1357.44,
-      "sessions": 242,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.87",
+      "ip": "219.100.37.162",
       "ping": 16,
-      "speed": 336.72,
-      "sessions": 72,
+      "speed": 357.25,
+      "sessions": 100,
       "l2tpIpsec": true
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.217",
+      "ip": "219.100.37.197",
+      "ping": 25,
+      "speed": 348.05,
+      "sessions": 78,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.114",
       "ping": 16,
-      "speed": 184.84,
-      "sessions": 107,
+      "speed": 922.75,
+      "sessions": 94,
       "l2tpIpsec": true
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.91",
-      "ping": 10,
-      "speed": 353.11,
-      "sessions": 128,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.52",
-      "ping": 14,
-      "speed": 617.78,
-      "sessions": 106,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.58",
-      "ping": 11,
-      "speed": 281.18,
-      "sessions": 50,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.190",
-      "ping": 21,
-      "speed": 345.86,
-      "sessions": 72,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.86",
+      "ip": "219.100.37.13",
       "ping": 22,
-      "speed": 336.85,
+      "speed": 295.94,
+      "sessions": 122,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.61",
+      "ping": 12,
+      "speed": 357.53,
+      "sessions": 39,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.28",
+      "ping": 18,
+      "speed": 288.51,
+      "sessions": 86,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.121",
+      "ping": 16,
+      "speed": 329.21,
+      "sessions": 58,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.182",
+      "ping": 14,
+      "speed": 355.05,
+      "sessions": 60,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.31",
+      "ping": 19,
+      "speed": 265.15,
+      "sessions": 88,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.199",
+      "ping": 24,
+      "speed": 363.97,
+      "sessions": 77,
+      "l2tpIpsec": true
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.106",
+      "ping": 26,
+      "speed": 291.14,
       "sessions": 46,
       "l2tpIpsec": true
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.188",
-      "ping": 17,
-      "speed": 277.69,
-      "sessions": 38,
+      "ip": "219.100.37.85",
+      "ping": 12,
+      "speed": 894.54,
+      "sessions": 98,
       "l2tpIpsec": true
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.178",
-      "ping": 15,
-      "speed": 955.89,
-      "sessions": 130,
+      "ip": "219.100.37.55",
+      "ping": 19,
+      "speed": 369.26,
+      "sessions": 163,
       "l2tpIpsec": true
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.174",
-      "ping": 15,
-      "speed": 349.35,
-      "sessions": 66,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.107",
-      "ping": 23,
-      "speed": 350.45,
-      "sessions": 46,
-      "l2tpIpsec": true
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.3",
-      "ping": 20,
-      "speed": 383.55,
-      "sessions": 140,
+      "ip": "219.100.37.12",
+      "ping": 18,
+      "speed": 301.3,
+      "sessions": 100,
       "l2tpIpsec": true
     }
   ]
