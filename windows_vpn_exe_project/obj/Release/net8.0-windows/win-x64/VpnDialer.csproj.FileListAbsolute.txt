@@ -1,0 +1,12 @@
+D:\DownLoads\windows_vpn_exe_project\bin\Release\net8.0-windows\win-x64\VpnDialer.exe
+D:\DownLoads\windows_vpn_exe_project\bin\Release\net8.0-windows\win-x64\VpnDialer.deps.json
+D:\DownLoads\windows_vpn_exe_project\bin\Release\net8.0-windows\win-x64\VpnDialer.runtimeconfig.json
+D:\DownLoads\windows_vpn_exe_project\bin\Release\net8.0-windows\win-x64\VpnDialer.dll
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\VpnDialer.GeneratedMSBuildEditorConfig.editorconfig
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\VpnDialer.AssemblyInfoInputs.cache
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\VpnDialer.AssemblyInfo.cs
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\VpnDialer.csproj.CoreCompileInputs.cache
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\VpnDialer.dll
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\refint\VpnDialer.dll
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\VpnDialer.genruntimeconfig.cache
+D:\DownLoads\windows_vpn_exe_project\obj\Release\net8.0-windows\win-x64\ref\VpnDialer.dll
