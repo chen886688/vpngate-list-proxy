@@ -1,21 +1,22 @@
-# iPhone 手机网页部署（GitHub Pages）
+# iPhone 手机服务器列表网页（GitHub Pages）
 
-这个版本把 iPhone 风格页面直接与同仓库的 `servers.json` 配合。页面打开时加载 JSON，刷新按钮立即重新读取；页面开着时每 15 分钟检查一次。数据文件仍由已有 GitHub Actions 每小时更新。
+页面适用于手机窄屏：已移除顶部配置助手卡片与搜索框；轻点服务器卡片选中后，卡片内会出现“复制 IP”按钮。页面启动时默认读取与手机网页同源的 GitHub Pages `servers.json`；“刷新列表”手动重新读取该 JSON；“在线更新”按钮通过 Render 中继抓取 VPN Gate 官网。两种更新相互独立，页面不再周期性自动刷新，也不请求旧 Worker 或 GitHub Raw。
 
-## 把文件放进你现有仓库
+## 更新与部署
 
-1. 下载并解压此包。
-2. 把 `index.html`、`update_servers.py`、`servers.json` 复制到你本地克隆的 `vpngate-list-proxy` 仓库**根目录**，覆盖旧的 `update_servers.py` 和 `servers.json`。
-3. 用 GitHub Desktop 提交并推送这些改动。
-4. 在 GitHub 网页打开仓库 **Settings → Pages**：
-   - Build and deployment 的 Source 选 **Deploy from a branch**。
-   - Branch 选 **main**，目录选 **/(root)**，点 **Save**。
-5. 等 Pages 发布后，用 iPhone Safari 打开：
+1. 下载并解压项目包。
+2. 将 `index.html`、`update_servers.py`、`servers.json` 复制到你本地克隆的 `vpngate-list-proxy` 仓库根目录。
+3. 在 GitHub Desktop 提交并推送这些改动；也可在 GitHub 网页上传文件。
+4. 在 GitHub 仓库 **Settings → Pages** 确认从 `main` 分支的 `/(root)` 发布。
+5. 发布完成后，在 iPhone Safari 打开：
    `https://chen886688.github.io/vpngate-list-proxy/`
 
-## 发布后确认
+## 发布后检查
 
-- 在 GitHub Actions 手动运行一次 `Update VPN Gate server list`，确认成功，并检查 `servers.json` 包含 15 台。
-- 页面里的“刷新”按钮会重新读取同目录的 JSON；后台更新计划为每小时一次，GitHub 可能延迟。
-- 页面是服务器列表和 iPhone 手动配置说明，不会直接启动系统 VPN。
-- 如果 Pages 的地址显示 404，先检查仓库是公开的、Pages 使用 `main / (root)`，然后等几分钟再访问。
+- 页面打开后，应显示 Pages JSON 的服务器列表和更新时间。
+- “刷新列表”应从同仓库的 Pages `servers.json` 更新；“在线更新”则请求 `https://vpngate-list-relay.onrender.com/servers?refresh=1`，状态会区分官网实时抓取、Render 缓存或备用数据。
+- 如果 Pages JSON 读取失败，列表会保留现有内容；可稍后重试。Render 免费实例休眠后，在线更新可能需要等待唤醒。
+- 当前网页只用于选服务器、复制 IP；不会直接连接 iPhone VPN。VPN Gate 公共中继不建议用于敏感流量。
+- 本地 HTML 文件直接打开时，受浏览器跨域限制，在线列表请求可能失败；请通过已发布的 Pages 网址测试。
+
+该改动只修改本地工作区文件，未自动推送 GitHub，也未替你发布网站。

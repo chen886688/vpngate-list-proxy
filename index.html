@@ -1,47 +1,91 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#071322"><title>VPN Gate · iPhone 网页预览</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071322">
+<title>VPN Gate · iPhone 服务器列表</title>
 <style>
-:root{--bg:#071322;--panel:#101f32;--panel2:#14263b;--line:rgba(255,255,255,.09);--text:#f4f7fb;--muted:#9aaec4;--mint:#56e0b2;--blue:#64a9ff;--yellow:#ffd36e;--red:#ff7c88}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 20% -10%,#173856 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}button,input{font:inherit}button{cursor:pointer}.app{width:min(100%,480px);min-height:100vh;margin:auto;padding:20px 18px 34px}.top{display:flex;align-items:center;justify-content:space-between;margin:8px 0 22px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#67b8ff,#2574e8);display:grid;place-items:center;color:#fff;font-weight:900;font-size:24px;box-shadow:0 7px 22px #2679e655}.brandName{font-weight:800;font-size:17px;letter-spacing:.2px}.brandSub{font-size:11px;color:var(--muted);margin-top:1px}.topPill{font-size:11px;color:#b8cbe0;border:1px solid var(--line);padding:6px 9px;border-radius:99px}.headline{margin:0 0 14px;font-size:25px;letter-spacing:-.5px}.subhead{margin:-8px 0 18px;color:var(--muted);font-size:13px}.connectCard{border:1px solid #31506a;background:linear-gradient(135deg,#15314a,#102237);border-radius:20px;padding:17px;box-shadow:0 16px 34px #0003}.connectRow{display:flex;align-items:center;justify-content:space-between;gap:12px}.state{display:flex;align-items:center;gap:9px;font-weight:700}.dot{width:9px;height:9px;background:#7c8797;border-radius:50%;box-shadow:0 0 0 5px #7c879722}.selected{font-size:13px;color:#c8d6e6;margin:13px 0 14px;word-break:break-all}.selected b{color:#fff;font-weight:650}.mainBtn{width:100%;border:0;border-radius:12px;background:linear-gradient(100deg,#47d8ad,#39cfa3);color:#06251c;font-weight:800;padding:13px 15px;box-shadow:0 8px 20px #32c99b30}.mainBtn:active{transform:scale(.99)}.security{font-size:11px;color:var(--muted);text-align:center;margin-top:10px}.sectionHead{display:flex;justify-content:space-between;align-items:center;margin:24px 2px 10px}.sectionHead h2{font-size:16px;margin:0}.count{color:var(--muted);font-size:12px;display:block}.liveState{font-size:10px;color:var(--mint);display:block;margin-top:2px}.refreshBtn{border:1px solid #3a5c7c;background:#122b42;color:#cce8ff;border-radius:9px;padding:7px 10px;font-size:12px;font-weight:700}.refreshBtn:disabled{opacity:.55}.search{margin:0 0 10px;position:relative}.search input{width:100%;height:43px;border:1px solid var(--line);border-radius:12px;background:#0d1b2b;color:var(--text);padding:0 13px 0 39px;outline:none}.search input:focus{border-color:#63aaff}.search span{position:absolute;left:13px;top:9px;color:var(--muted);font-size:17px}.list{display:flex;flex-direction:column;gap:9px}.server{display:flex;align-items:center;gap:11px;padding:12px;background:linear-gradient(145deg,#102137,#0d1b2d);border:1px solid var(--line);border-radius:14px;transition:.15s}.server.selectedServer{border-color:#56e0b2;box-shadow:0 0 0 2px #56e0b21b}.flag{width:34px;height:34px;border-radius:11px;background:#fff1;display:grid;place-items:center;font-size:18px;flex:none}.details{min-width:0;flex:1}.countryLine{display:flex;align-items:center;gap:7px;font-weight:700}.ip{font-size:12px;color:#adc1d8;margin-top:2px;font-variant-numeric:tabular-nums}.metrics{display:flex;gap:9px;align-items:center;margin-top:5px;font-size:11px;color:var(--muted)}.metric strong{color:#eaf3fc;font-weight:700}.ping{color:var(--mint)}.speed{color:#a4caff}.check{color:var(--mint);font-weight:900;font-size:17px;padding-right:3px}.empty{padding:26px;text-align:center;color:var(--muted)}.snapshot{font-size:11px;color:#a9bed4;margin:14px 3px 0;line-height:1.5}.warn{margin-top:16px;padding:12px 13px;border:1px solid #705d354f;background:#30271477;color:#e9d29c;border-radius:12px;font-size:12px}.modal{position:fixed;inset:0;background:#020812b8;display:none;align-items:flex-end;justify-content:center;padding:18px;padding-bottom:max(18px,env(safe-area-inset-bottom));z-index:5}.modal.show{display:flex}.sheet{width:min(100%,460px);background:#13243a;border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 20px 70px #0009}.sheetHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.sheet h3{margin:0;font-size:18px}.x{border:0;background:#ffffff12;color:var(--text);border-radius:50%;width:32px;height:32px}.sheet p{font-size:13px;color:#bccbdd;margin:8px 0}.steps{padding-left:20px;color:#e0eaf5;font-size:13px}.steps li{margin:7px 0}.creds{background:#0b1828;border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin:12px 0;font-size:13px;display:grid;gap:7px}.creds span{color:var(--muted)}.copyBtn{border:1px solid #4c789f;background:#16334d;color:#dff2ff;border-radius:9px;padding:8px 11px;font-weight:700}.sheetFoot{font-size:11px!important;color:#e6c879!important}.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,18px);opacity:0;transition:.2s;background:#eef8ff;color:#102035;border-radius:99px;padding:9px 14px;font-size:12px;font-weight:700;pointer-events:none;z-index:9}.toast.show{transform:translate(-50%,0);opacity:1}
-</style></head>
+:root{--bg:#071322;--panel:#101f32;--line:rgba(255,255,255,.09);--text:#f4f7fb;--muted:#9aaec4;--mint:#56e0b2;--blue:#64a9ff;--red:#ff9a9a}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(900px 600px at 20% -10%,#173856 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}button{font:inherit;cursor:pointer}.app{width:min(100%,480px);min-height:100vh;margin:auto;padding:20px 18px 34px}.top{display:flex;align-items:center;justify-content:space-between;margin:8px 0 22px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#67b8ff,#2574e8);display:grid;place-items:center;color:#fff;font-weight:900;font-size:24px;box-shadow:0 7px 22px #2679e655}.brandName{font-weight:800;font-size:17px;letter-spacing:.2px}.brandSub{font-size:11px;color:var(--muted);margin-top:1px}.topPill{font-size:11px;color:#b8cbe0;border:1px solid var(--line);padding:6px 9px;border-radius:99px}.headline{margin:0 0 6px;font-size:25px;letter-spacing:-.5px}.subhead{margin:0 0 19px;color:var(--muted);font-size:13px}.sectionHead{display:flex;justify-content:space-between;align-items:flex-end;margin:12px 2px 10px}.sectionHead h2{font-size:16px;margin:0 0 2px}.count{color:var(--muted);font-size:12px;display:block}.liveState{font-size:10px;color:var(--mint);display:block;margin-top:3px;min-height:14px}.actions{display:flex;gap:8px;margin:0 0 12px}.refreshBtn{flex:1;border:1px solid #3a5c7c;background:#122b42;color:#cce8ff;border-radius:9px;padding:9px 10px;font-size:12px;font-weight:750}.refreshBtn.online{border-color:#358171;background:#11352f;color:#a9f1de}.refreshBtn:disabled{opacity:.55;cursor:wait}.list{display:flex;flex-direction:column;gap:9px}.server{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:10px;padding:13px;background:linear-gradient(145deg,#102137,#0d1b2d);border:1px solid var(--line);border-radius:15px;transition:border-color .15s,box-shadow .15s}.server.selectedServer{border-color:#56e0b2;box-shadow:0 0 0 2px #56e0b21b}.flag{width:38px;height:38px;border-radius:12px;background:#fff1;display:grid;place-items:center;font-size:19px;flex:none}.details{min-width:0}.countryLine{display:flex;align-items:center;gap:7px;font-weight:750}.rank{font-size:10px;color:#b8cbe0;border:1px solid #ffffff20;border-radius:99px;padding:3px 7px}.ip{font-size:13px;color:#dce8f5;margin-top:3px;font-variant-numeric:tabular-nums;word-break:break-all}.metrics{display:flex;gap:9px;align-items:center;margin-top:5px;font-size:11px;color:var(--muted);flex-wrap:wrap}.metric strong{color:#eaf3fc;font-weight:700}.ping{color:var(--mint)}.speed{color:#a4caff}.selectButton{border:0;background:transparent;color:var(--mint);font-size:19px;font-weight:900;padding:8px 3px;min-width:30px}.copyBtn{grid-column:2/4;justify-self:end;border:1px solid #4c789f;background:#16334d;color:#dff2ff;border-radius:9px;padding:7px 12px;font-size:11px;font-weight:750}.empty{padding:26px 14px;text-align:center;color:var(--muted);border:1px dashed #ffffff20;border-radius:14px}.empty.error{color:var(--red)}.snapshot{font-size:11px;color:#a9bed4;margin:13px 3px 0;line-height:1.5}.warn{margin-top:15px;padding:11px 12px;border:1px solid #705d354f;background:#30271477;color:#e9d29c;border-radius:12px;font-size:11px}.toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom));transform:translate(-50%,18px);opacity:0;transition:.2s;background:#eef8ff;color:#102035;border-radius:99px;padding:9px 14px;font-size:12px;font-weight:750;pointer-events:none;z-index:9;white-space:nowrap}.toast.show{transform:translate(-50%,0);opacity:1}
+</style>
+</head>
 <body>
 <main class="app">
-<header class="top"><div class="brand"><div class="logo">V</div><div><div class="brandName">VPN Gate</div><div class="brandSub">iPhone 服务器列表</div></div></div><span class="topPill">L2TP / IPsec</span></header>
-<h1 class="headline">选择中继服务器</h1><p class="subhead">查看 VPN Gate 当前服务器，并复制 IP 到 iPhone VPN 设置</p>
-<section class="connectCard"><div class="connectRow"><div class="state"><i class="dot"></i><span>尚未连接</span></div><span class="topPill">配置助手</span></div><div class="selected">当前选择：<b id="selectedIp">219.100.37.224</b></div><button class="mainBtn" id="howto">在 iPhone 添加 VPN 配置</button><div class="security">网页不能直接启动 iOS 系统 VPN；可查看手动添加步骤</div></section>
-<div class="sectionHead"><div><h2>推荐服务器</h2><span class="count" id="count">15 台 · L2TP/IPsec</span><small class="liveState" id="listStatus">离线示例数据</small></div><button class="refreshBtn" id="refreshButton">↻ 刷新</button></div>
-<div class="search"><span>⌕</span><input id="filter" type="search" placeholder="搜索 IP 或国家" autocomplete="off"></div>
-<div class="list" id="serverList"></div>
-<p class="snapshot">列表由 GitHub Actions 定时更新；打开页面时自动读取，点击“刷新”可立即重新读取。更新时间取决于云端任务。</p>
-<div class="warn">安全提醒：VPN Gate 是公共志愿者中继，运营者和可用性各异。请勿用于敏感账号、支付或私密通信。</div>
+  <header class="top">
+    <div class="brand"><div class="logo">V</div><div><div class="brandName">VPN Gate</div><div class="brandSub">iPhone 服务器列表</div></div></div>
+    <span class="topPill">L2TP / IPsec</span>
+  </header>
+  <h1 class="headline">选择中继服务器</h1>
+  <p class="subhead">点选服务器后，使用卡片上的“复制 IP”按钮</p>
+
+  <div class="sectionHead">
+    <div><h2>推荐服务器</h2><span class="count" id="count">正在加载…</span><small class="liveState" id="listStatus">读取 GitHub Pages 列表…</small></div>
+  </div>
+  <div class="actions">
+    <button class="refreshBtn" id="refreshButton">↻ 刷新列表</button>
+    <button class="refreshBtn online" id="onlineButton" title="通过 Render 中继获取 VPN Gate 官网列表">⚡ 在线更新</button>
+  </div>
+  <section class="list" id="serverList" aria-label="VPN Gate 服务器列表"><div class="empty">正在加载服务器…</div></section>
+  <p class="snapshot">默认读取 GitHub Pages 定时列表；“在线更新”通过 Render 中继获取官网数据。</p>
+  <div class="warn">安全提醒：VPN Gate 是公共志愿者中继，运营者和可用性各异。请勿用于敏感账号、支付或私密通信。</div>
 </main>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><section class="sheet"><div class="sheetHead"><h3 id="modalTitle">在 iPhone 添加 VPN</h3><button class="x" id="close" aria-label="关闭">×</button></div><p>当前网页不能直接拨号。你可以在 iPhone 系统设置里手动创建 L2TP/IPsec 配置：</p><ol class="steps"><li>打开“设置 → 通用 → VPN 与设备管理 → VPN”。</li><li>选择“添加 VPN 配置…”，类型选“L2TP”。</li><li>填写下方服务器、账号、密码和密钥，再保存并连接。</li></ol><div class="creds"><div><span>服务器：</span><b id="modalServer">—</b> <button class="copyBtn" id="copyServer">复制 IP</button></div><div><span>账号：</span><b>vpn</b></div><div><span>密码：</span><b>vpn</b></div><div><span>密钥：</span><b>vpn</b></div></div><p class="sheetFoot">网页仅展示配置提示；需要在 iOS 设置中确认并连接。</p></section></div>
-<div class="toast" id="toast">已复制</div>
+<div class="toast" id="toast" aria-live="polite">已复制</div>
 <script>
-let servers=[
- {country:"日本",ip:"219.100.37.206",ping:20,speed:270.54,sessions:169},
- {country:"日本",ip:"219.100.37.58",ping:11,speed:281.18,sessions:50},
- {country:"日本",ip:"219.100.37.183",ping:12,speed:504.11,sessions:58},
- {country:"日本",ip:"219.100.37.179",ping:10,speed:354.18,sessions:81},
- {country:"日本",ip:"219.100.37.27",ping:26,speed:294.93,sessions:43},
- {country:"日本",ip:"219.100.37.64",ping:25,speed:305.29,sessions:89},
- {country:"日本",ip:"219.100.37.22",ping:9,speed:354.97,sessions:118},
- {country:"日本",ip:"219.100.37.85",ping:12,speed:894.54,sessions:91},
- {country:"日本",ip:"219.100.37.190",ping:21,speed:345.86,sessions:72},
- {country:"日本",ip:"219.100.37.122",ping:8,speed:300.58,sessions:89},
- {country:"日本",ip:"219.100.37.182",ping:14,speed:355.05,sessions:58},
- {country:"日本",ip:"219.100.37.105",ping:26,speed:282.59,sessions:45},
- {country:"日本",ip:"219.100.37.126",ping:12,speed:309.96,sessions:75},
- {country:"日本",ip:"219.100.37.94",ping:8,speed:375.77,sessions:80},
- {country:"日本",ip:"219.100.37.53",ping:9,speed:431.69,sessions:134}
-];
-let selected=servers[0]?.ip||'219.100.37.200';const list=document.getElementById('serverList');
-function render(){const q=document.getElementById('filter').value.trim().toLowerCase();const items=servers.filter(s=>s.ip.includes(q)||s.country.toLowerCase().includes(q));document.getElementById('count').textContent=`${items.length} 台 · L2TP/IPsec`;list.innerHTML='';if(!items.length){list.innerHTML='<div class="empty">没有匹配的服务器</div>';return}items.forEach((s,i)=>{const el=document.createElement('button');el.type='button';el.className='server'+(s.ip===selected?' selectedServer':'');el.innerHTML=`<span class="flag">🇯🇵</span><span class="details"><span class="countryLine">${s.country} <span class="topPill">#${servers.indexOf(s)+1}</span></span><span class="ip">${s.ip}</span><span class="metrics"><span class="metric ping">Ping <strong>${s.ping} ms</strong></span><span class="metric speed">${s.speed} Mbps</span><span class="metric">${s.sessions} 会话</span></span></span><span class="check">${s.ip===selected?'✓':'›'}</span>`;el.addEventListener('click',()=>{selected=s.ip;document.getElementById('selectedIp').textContent=selected;document.getElementById('modalServer').textContent=selected;render()});list.appendChild(el)})}
-document.getElementById('filter').addEventListener('input',render);render();
-async function refreshServers(){const btn=document.getElementById('refreshButton');const label=document.getElementById('listStatus');btn.disabled=true;label.textContent='正在刷新…';try{const response=await fetch('./servers.json?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();if(!Array.isArray(data.servers)||!data.servers.length)throw new Error('empty server list');servers=data.servers.filter(s=>s.l2tpIpsec!==false).slice(0,15).map(s=>({...s,country:(s.country||'').toLowerCase()==='japan'?'日本':s.country}));if(!servers.some(s=>s.ip===selected))selected=servers[0].ip;document.getElementById('selectedIp').textContent=selected;document.getElementById('modalServer').textContent=selected;render();const stamp=new Date(data.updatedAtUtc||data.updatedAt||Date.now()).toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'});label.textContent='实时列表 · '+stamp;toast('已更新 '+servers.length+' 台')}catch(e){label.textContent=location.protocol==='file:'?'离线示例数据':'刷新失败 · 保留当前列表';toast(location.protocol==='file:'?'本地 HTML 为静态快照，请通过网页地址打开':'暂时无法刷新，保留当前列表')}finally{btn.disabled=false}}
-document.getElementById('selectedIp').textContent=selected;document.getElementById('modalServer').textContent=selected;document.getElementById('refreshButton').addEventListener('click',refreshServers);if(location.protocol!=='file:'){refreshServers();setInterval(refreshServers,15*60*1000);}
-const modal=document.getElementById('modal');document.getElementById('howto').onclick=()=>{document.getElementById('modalServer').textContent=selected;modal.classList.add('show')};document.getElementById('close').onclick=()=>modal.classList.remove('show');modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('show')});
-let toastTimer;function toast(text){const t=document.getElementById('toast');t.textContent=text;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),1600)}
-document.getElementById('copyServer').onclick=async()=>{try{await navigator.clipboard.writeText(selected);toast('服务器 IP 已复制')}catch{toast('复制失败，请手动复制：'+selected)}};
-</script></body></html>
+'use strict';
+const PAGES_URL='./servers.json';
+const RENDER_URL='https://vpngate-list-relay.onrender.com/servers?refresh=1';
+const STORAGE_KEY='vpngate-mobile-selected-ip';
+const list=document.getElementById('serverList');
+let servers=[];
+let selected='';
+let busy=false;
+let toastTimer;
+const countryNames={Japan:'日本','United States':'美国',USA:'美国','Korea Republic of':'韩国','South Korea':'韩国',Romania:'罗马尼亚',Germany:'德国',France:'法国',Singapore:'新加坡',Canada:'加拿大','United Kingdom':'英国',Netherlands:'荷兰',Taiwan:'台湾','Hong Kong':'香港',Russia:'俄罗斯',Australia:'澳大利亚'};
+const countryFlags={Japan:'🇯🇵','United States':'🇺🇸',USA:'🇺🇸','Korea Republic of':'🇰🇷','South Korea':'🇰🇷',Romania:'🇷🇴',Germany:'🇩🇪',France:'🇫🇷',Singapore:'🇸🇬',Canada:'🇨🇦','United Kingdom':'🇬🇧',Netherlands:'🇳🇱',Taiwan:'🇹🇼','Hong Kong':'🇭🇰',Russia:'🇷🇺',Australia:'🇦🇺'};
+function countryName(value){return countryNames[value]||value||'未知'}
+function countryFlag(value){return countryFlags[value]||'🌐'}
+function timeLabel(value){if(!value)return '时间未知';const d=new Date(value);return Number.isNaN(d.getTime())?'时间未知':d.toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'})}
+function toast(text){const el=document.getElementById('toast');el.textContent=text;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),1700)}
+function setStatus(text,isError=false){const el=document.getElementById('listStatus');el.textContent=text;el.style.color=isError?'var(--red)':'var(--mint)'}
+function setBusy(value){busy=value;document.getElementById('refreshButton').disabled=value;document.getElementById('onlineButton').disabled=value}
+async function fetchJson(url,timeoutMs=30000){const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeoutMs);try{const response=await fetch(url,{cache:'no-store',signal:controller.signal});if(!response.ok)throw new Error(`HTTP ${response.status}`);return await response.json()}finally{clearTimeout(timer)}}
+function normalized(data){if(!Array.isArray(data?.servers))throw new Error('列表格式不正确');const result=data.servers.filter(s=>s&&s.ip&&s.l2tpIpsec!==false).slice(0,15).map((s,index)=>({...s,country:countryName(s.country),flag:countryFlag(s.country),sourceRank:index+1,ping:Number(s.ping)||0,speed:Number(s.speed)||0,sessions:Number(s.sessions)||0}));if(!result.length)throw new Error('没有可用服务器');return result}
+function persistSelected(){try{localStorage.setItem(STORAGE_KEY,selected)}catch{}}
+function selectServer(ip){selected=ip;persistSelected();render()}
+function render(){
+  document.getElementById('count').textContent=`${servers.length} 台 · L2TP/IPsec`;
+  list.replaceChildren();
+  if(!servers.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='暂无服务器，请刷新列表';list.append(empty);return}
+  servers.forEach((server,index)=>{
+    const card=document.createElement('article');card.className='server'+(server.ip===selected?' selectedServer':'');card.tabIndex=0;card.setAttribute('role','button');card.setAttribute('aria-label',`选择服务器 ${server.ip}`);card.addEventListener('click',()=>selectServer(server.ip));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();selectServer(server.ip)}});
+    const flag=document.createElement('span');flag.className='flag';flag.textContent=server.flag;
+    const details=document.createElement('div');details.className='details';
+    const countryLine=document.createElement('div');countryLine.className='countryLine';
+    const country=document.createElement('span');country.textContent=server.country;
+    const rank=document.createElement('span');rank.className='rank';rank.textContent=`#${index+1}`;
+    countryLine.append(country,rank);
+    const ip=document.createElement('div');ip.className='ip';ip.textContent=server.ip;
+    const metrics=document.createElement('div');metrics.className='metrics';
+    const ping=document.createElement('span');ping.className='metric ping';ping.append('Ping ');const pingValue=document.createElement('strong');pingValue.textContent=`${server.ping} ms`;ping.append(pingValue);
+    const speed=document.createElement('span');speed.className='metric speed';speed.textContent=`${server.speed.toFixed(2)} Mbps`;
+    const sessions=document.createElement('span');sessions.className='metric';sessions.textContent=`${server.sessions} 会话`;
+    metrics.append(ping,speed,sessions);details.append(countryLine,ip,metrics);
+    const select=document.createElement('button');select.type='button';select.className='selectButton';select.setAttribute('aria-label',`选择 ${server.ip}`);select.textContent=server.ip===selected?'✓':'›';
+    select.addEventListener('click',event=>{event.stopPropagation();selectServer(server.ip)});
+    card.append(flag,details,select);
+    if(server.ip===selected){const copy=document.createElement('button');copy.type='button';copy.className='copyBtn';copy.textContent='复制 IP';copy.addEventListener('click',event=>{event.stopPropagation();copyIp(server.ip)});card.append(copy)}
+    list.append(card);
+  });
+}
+async function copyIp(ip){try{if(navigator.clipboard?.writeText)await navigator.clipboard.writeText(ip);else throw new Error('clipboard unavailable');toast(`已复制 ${ip}`)}catch{try{const input=document.createElement('textarea');input.value=ip;input.style.position='fixed';input.style.opacity='0';document.body.append(input);input.select();const ok=document.execCommand('copy');input.remove();if(!ok)throw new Error('copy failed');toast(`已复制 ${ip}`)}catch{toast(`复制失败，请手动复制：${ip}`)}}}
+async function applyData(data,source){const fresh=normalized(data);servers=fresh;const previous=selected||(()=>{try{return localStorage.getItem(STORAGE_KEY)||''}catch{return ''}})();selected=fresh.some(s=>s.ip===previous)?previous:fresh[0].ip;persistSelected();render();const when=timeLabel(data.updatedAtUtc||data.updatedAt);if(source==='pages')setStatus(`GitHub Pages 列表 · ${when}`);else{const state=data.sourceStatus==='live'?'官网实时抓取':data.sourceStatus==='cached'?'Render 缓存':`备用数据 ${data.sourceStatus||'未知'}`;setStatus(`Render ${state} · ${when}`,data.sourceStatus==='stale-cache'||data.sourceStatus==='stale-fallback'||data.sourceStatus==='unavailable')}}
+async function loadPages(isInitial=false){if(busy)return;setBusy(true);setStatus(isInitial?'正在加载 GitHub Pages JSON…':'正在从 GitHub Pages 刷新…');try{const data=await fetchJson(`${PAGES_URL}?ts=${Date.now()}`);await applyData(data,'pages');if(!isInitial)toast(`列表已刷新：${servers.length} 台`)}catch(error){setStatus('Pages 加载失败 · 保留现有列表',true);if(!servers.length){list.innerHTML='<div class="empty error">暂时无法加载列表，请检查网络后重试</div>'}if(!isInitial)toast('刷新失败，保留旧列表');console.error(error)}finally{setBusy(false)}}
+async function onlineUpdate(){if(busy)return;setBusy(true);setStatus('正在通过 Render 中继获取官网服务器…');try{const data=await fetchJson(RENDER_URL,120000);await applyData(data,'render');toast(`在线更新完成：${servers.length} 台`)}catch(error){setStatus('Render 暂不可用 · 保留现有列表',true);toast('在线更新失败，保留旧列表');console.error(error)}finally{setBusy(false)}}
+document.getElementById('refreshButton').addEventListener('click',()=>loadPages(false));
+document.getElementById('onlineButton').addEventListener('click',onlineUpdate);
+try{const saved=localStorage.getItem(STORAGE_KEY);if(saved)selected=saved}catch{}
+loadPages(true);
+</script>
+</body>
+</html>
