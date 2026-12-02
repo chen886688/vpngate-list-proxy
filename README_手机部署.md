@@ -5,11 +5,13 @@
 ## 更新与部署
 
 1. 下载并解压项目包。
-2. 将 `index.html`、`update_servers.py`、`servers.json` 复制到你本地克隆的 `vpngate-list-proxy` 仓库根目录。
+2. 将 `index.html`、`manifest.webmanifest`、`update_servers.py`、`servers.json` 和 `icons` 文件夹复制到你本地克隆的 `vpngate-list-proxy` 仓库根目录。
 3. 在 GitHub Desktop 提交并推送这些改动；也可在 GitHub 网页上传文件。
 4. 在 GitHub 仓库 **Settings → Pages** 确认从 `main` 分支的 `/(root)` 发布。
 5. 发布完成后，在 iPhone Safari 打开：
    `https://chen886688.github.io/vpngate-list-proxy/`
+6. 在 Safari 点“分享”→“添加到主屏幕”；若出现“作为网页 App 打开 / Open as Web App”，请开启，再点“添加”。以后从主屏幕上的 VPN Gate 图标启动，就会以独立窗口打开，不显示 Safari 地址栏和底部工具栏。
+7. 如果之前已添加过旧书签/图标，请先从主屏幕删除，再重新添加一次，让 iPhone 读取新的独立窗口设置。
 
 ## 发布后检查
 
