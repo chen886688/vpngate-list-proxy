@@ -84,11 +84,7 @@ def parse_servers(page: str) -> list[dict]:
 
     if not result:
         raise RuntimeError("No L2TP/IPsec servers parsed; leaving previous list unchanged")
-    result.sort(key=lambda server: (
-        server["uptimeDays"] is None,
-        server["uptimeDays"] if server["uptimeDays"] is not None else 0,
-        server["sourceRank"],
-    ))
+    result.sort(key=lambda server: (-server["speed"], server["sourceRank"]))
     return result[:15]
 
 
@@ -97,6 +93,7 @@ def main() -> None:
     payload = {
         "source": SOURCE_URL,
         "updatedAtUtc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "sortOrder": "speed-desc",
         "servers": servers,
     }
     encoded = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
