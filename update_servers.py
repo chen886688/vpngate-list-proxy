@@ -64,6 +64,7 @@ def parse_servers(page: str) -> list[dict]:
         ping_match = re.search(r"Ping\s*:\s*(\d+)\s*ms", quality, re.I)
         speed_match = re.search(r"([\d,.]+)\s*Mbps", quality, re.I)
         sessions_match = re.search(r"(\d+)\s*会话", sessions_text)
+        uptime_match = re.search(r"(\d+)\s*天", sessions_text)
         speed = 0.0
         if speed_match:
             try:
@@ -76,14 +77,19 @@ def parse_servers(page: str) -> list[dict]:
             "ping": int(ping_match.group(1)) if ping_match else 0,
             "speed": speed,
             "sessions": int(sessions_match.group(1)) if sessions_match else 0,
+            "uptimeDays": int(uptime_match.group(1)) if uptime_match else None,
+            "sourceRank": len(result) + 1,
             "l2tpIpsec": True,
         })
-        if len(result) >= 15:
-            break
 
     if not result:
         raise RuntimeError("No L2TP/IPsec servers parsed; leaving previous list unchanged")
-    return result
+    result.sort(key=lambda server: (
+        server["uptimeDays"] is None,
+        server["uptimeDays"] if server["uptimeDays"] is not None else 0,
+        server["sourceRank"],
+    ))
+    return result[:15]
 
 
 def main() -> None:
