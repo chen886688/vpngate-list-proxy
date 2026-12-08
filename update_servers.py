@@ -84,7 +84,23 @@ def parse_servers(page: str) -> list[dict]:
 
     if not result:
         raise RuntimeError("No L2TP/IPsec servers parsed; leaving previous list unchanged")
-    result.sort(key=lambda server: (-server["speed"], server["sourceRank"]))
+    def norm_low(value, low, high):
+        return 1.0 if high <= low else max(0.0, min(1.0, (high - value) / (high - low)))
+
+    def norm_high(value, low, high):
+        return 1.0 if high <= low else max(0.0, min(1.0, (value - low) / (high - low)))
+
+    pings = [server["ping"] for server in result]
+    speeds = [server["speed"] for server in result]
+    sessions = [server["sessions"] for server in result]
+    ranks = [server["sourceRank"] for server in result]
+    for server in result:
+        server["compositeScore"] = round(100 * (
+            0.40 * norm_low(server["ping"], min(pings), max(pings)) +
+            0.35 * norm_high(server["speed"], min(speeds), max(speeds)) +
+            0.15 * norm_low(server["sessions"], min(sessions), max(sessions)) +
+            0.10 * norm_low(server["sourceRank"], min(ranks), max(ranks))), 6)
+    result.sort(key=lambda server: (-server["compositeScore"], server["sourceRank"]))
     return result[:15]
 
 
@@ -93,7 +109,7 @@ def main() -> None:
     payload = {
         "source": SOURCE_URL,
         "updatedAtUtc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "sortOrder": "speed-desc",
+        "sortOrder": "composite-score",
         "servers": servers,
     }
     encoded = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"

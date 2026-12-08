@@ -15,7 +15,7 @@
 
 ## 发布后检查
 
-- 更新脚本会解析 VPN Gate 全部可用 L2TP/IPsec 节点，按速度从高到低选取最多 15 台；速度相同时保持源列表顺序。JSON 附带 `sortOrder: speed-desc`、`uptimeDays` 与 `sourceRank`。
+- 更新脚本会解析 VPN Gate 全部可用 L2TP/IPsec 节点，先按 Ping 40%、速度 35%、会话数 15%、源排名 10% 计算综合分，再选取最多 15 名。JSON 附带 `sortOrder: composite-score`、`compositeScore`、`uptimeDays` 与 `sourceRank`。
 - 页面打开后，应显示 Pages JSON 的服务器列表和更新时间。
 - “刷新列表”应从同仓库的 Pages `servers.json` 更新；“在线更新”则请求 `https://vpngate-list-relay.onrender.com/servers?refresh=1`，状态会区分官网实时抓取、Render 缓存或备用数据。
 - 如果 Pages JSON 读取失败，列表会保留现有内容；可稍后重试。Render 免费实例休眠后，在线更新可能需要等待唤醒。
