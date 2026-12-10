@@ -1,172 +1,172 @@
 {
   "source": "https://www.vpngate.net/cn/",
-  "updatedAtUtc": "2026-12-09T22:59:14+00:00",
+  "updatedAtUtc": "2026-12-10T01:14:48+00:00",
   "sortOrder": "composite-score",
   "servers": [
     {
       "country": "Japan",
-      "ip": "180.197.114.104",
-      "ping": 9,
-      "speed": 728.53,
-      "sessions": 67,
-      "uptimeDays": null,
-      "sourceRank": 16,
-      "l2tpIpsec": true,
-      "compositeScore": 67.534976
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.97",
-      "ping": 9,
-      "speed": 976.87,
-      "sessions": 253,
+      "ip": "219.100.37.178",
+      "ping": 12,
+      "speed": 1079.45,
+      "sessions": 194,
       "uptimeDays": 46,
-      "sourceRank": 14,
+      "sourceRank": 2,
       "l2tpIpsec": true,
-      "compositeScore": 64.586957
+      "compositeScore": 67.550607
     },
     {
       "country": "Romania",
       "ip": "217.138.212.62",
       "ping": 3,
-      "speed": 458.26,
-      "sessions": 145,
+      "speed": 490.23,
+      "sessions": 136,
       "uptimeDays": 15,
-      "sourceRank": 12,
+      "sourceRank": 9,
       "l2tpIpsec": true,
-      "compositeScore": 64.236057
+      "compositeScore": 63.804252
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.164",
+      "ip": "219.100.37.27",
       "ping": 9,
-      "speed": 448.81,
-      "sessions": 87,
+      "speed": 305.09,
+      "sessions": 55,
       "uptimeDays": 46,
-      "sourceRank": 5,
+      "sourceRank": 1,
       "l2tpIpsec": true,
-      "compositeScore": 61.088807
+      "compositeScore": 60.568336
     },
     {
       "country": "Japan",
       "ip": "115.179.206.241",
       "ping": 13,
       "speed": 703.11,
-      "sessions": 108,
+      "sessions": 100,
       "uptimeDays": 45,
-      "sourceRank": 11,
+      "sourceRank": 8,
       "l2tpIpsec": true,
-      "compositeScore": 59.194079
+      "compositeScore": 59.554711
     },
     {
       "country": "Croatia (LOCAL Name: Hrvatska)",
-      "ip": "150.40.105.12",
+      "ip": "150.40.105.19",
       "ping": 1,
-      "speed": 121.66,
-      "sessions": 81,
+      "speed": 188.04,
+      "sessions": 51,
       "uptimeDays": 7,
-      "sourceRank": 19,
+      "sourceRank": 20,
       "l2tpIpsec": true,
-      "compositeScore": 56.129436
+      "compositeScore": 59.375675
     },
     {
       "country": "Croatia (LOCAL Name: Hrvatska)",
       "ip": "150.40.105.16",
       "ping": 1,
       "speed": 77.91,
-      "sessions": 58,
+      "sessions": 69,
       "uptimeDays": 7,
-      "sourceRank": 21,
+      "sourceRank": 17,
       "l2tpIpsec": true,
-      "compositeScore": 55.127274
+      "compositeScore": 55.527532
+    },
+    {
+      "country": "Croatia (LOCAL Name: Hrvatska)",
+      "ip": "150.40.105.12",
+      "ping": 1,
+      "speed": 121.66,
+      "sessions": 84,
+      "uptimeDays": 7,
+      "sourceRank": 18,
+      "l2tpIpsec": true,
+      "compositeScore": 54.985539
     },
     {
       "country": "Croatia (LOCAL Name: Hrvatska)",
       "ip": "150.40.105.24",
       "ping": 2,
       "speed": 46.03,
-      "sessions": 87,
+      "sessions": 78,
       "uptimeDays": 7,
-      "sourceRank": 17,
+      "sourceRank": 15,
       "l2tpIpsec": true,
-      "compositeScore": 52.118012
+      "compositeScore": 53.099176
     },
     {
       "country": "Croatia (LOCAL Name: Hrvatska)",
       "ip": "150.40.105.20",
       "ping": 4,
       "speed": 120.38,
-      "sessions": 75,
+      "sessions": 81,
       "uptimeDays": 7,
-      "sourceRank": 18,
+      "sourceRank": 16,
       "l2tpIpsec": true,
-      "compositeScore": 51.792488
+      "compositeScore": 51.674337
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.223",
+      "ping": 9,
+      "speed": 332.57,
+      "sessions": 87,
+      "uptimeDays": 46,
+      "sourceRank": 14,
+      "l2tpIpsec": true,
+      "compositeScore": 51.502826
     },
     {
       "country": "Croatia (LOCAL Name: Hrvatska)",
       "ip": "150.40.105.25",
       "ping": 4,
       "speed": 71.9,
-      "sessions": 77,
+      "sessions": 66,
       "uptimeDays": 7,
-      "sourceRank": 20,
+      "sourceRank": 19,
       "l2tpIpsec": true,
-      "compositeScore": 48.826761
+      "compositeScore": 49.95377
     },
     {
       "country": "Japan",
-      "ip": "219.100.37.31",
-      "ping": 10,
-      "speed": 190.09,
-      "sessions": 108,
-      "uptimeDays": 46,
-      "sourceRank": 4,
-      "l2tpIpsec": true,
-      "compositeScore": 48.621689
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.90",
-      "ping": 13,
-      "speed": 201.09,
-      "sessions": 43,
-      "uptimeDays": 46,
-      "sourceRank": 6,
-      "l2tpIpsec": true,
-      "compositeScore": 47.46076
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.191",
-      "ping": 16,
-      "speed": 243.2,
-      "sessions": 45,
-      "uptimeDays": 46,
-      "sourceRank": 1,
-      "l2tpIpsec": true,
-      "compositeScore": 46.183866
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.123",
-      "ping": 9,
-      "speed": 225.68,
-      "sessions": 137,
-      "uptimeDays": 46,
-      "sourceRank": 13,
-      "l2tpIpsec": true,
-      "compositeScore": 45.127591
-    },
-    {
-      "country": "Japan",
-      "ip": "219.100.37.15",
-      "ping": 17,
-      "speed": 382.75,
-      "sessions": 104,
+      "ip": "219.100.37.189",
+      "ping": 18,
+      "speed": 343.58,
+      "sessions": 49,
       "uptimeDays": 46,
       "sourceRank": 3,
       "l2tpIpsec": true,
-      "compositeScore": 44.477593
+      "compositeScore": 47.537775
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.214",
+      "ping": 14,
+      "speed": 300.13,
+      "sessions": 94,
+      "uptimeDays": 46,
+      "sourceRank": 6,
+      "l2tpIpsec": true,
+      "compositeScore": 46.255974
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.51",
+      "ping": 24,
+      "speed": 618.46,
+      "sessions": 59,
+      "uptimeDays": 46,
+      "sourceRank": 4,
+      "l2tpIpsec": true,
+      "compositeScore": 45.941461
+    },
+    {
+      "country": "Japan",
+      "ip": "219.100.37.86",
+      "ping": 21,
+      "speed": 320.33,
+      "sessions": 61,
+      "uptimeDays": 46,
+      "sourceRank": 7,
+      "l2tpIpsec": true,
+      "compositeScore": 38.867475
     }
   ]
 }
